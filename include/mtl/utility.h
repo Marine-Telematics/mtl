@@ -76,6 +76,14 @@ class builder_object
     T *_obj;
 };
 
+/// @brief Support macro to create "method chaining" functions in the format 'with_name(type value) -> builder<T> &'.
+#define MTL_BUILDER_OBJECT_WITH(name, type, member)         \
+    auto with_##name(type const value) -> decltype(*this) & \
+    {                                                       \
+        this->object().member = value;                      \
+        return *this;                                       \
+    }
+
 /// @brief Runs a callable object at the end of the scope.
 /// @note This class is menat to be used by `mtl::defer`
 template<typename Fn>
