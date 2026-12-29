@@ -73,6 +73,8 @@ var NAVTREEINDEX0 =
 "function_8h_source.html":[1,0,0,0,8],
 "functions.html":[0,3,0],
 "functions_func.html":[0,3,1],
+"globals.html":[1,1,0],
+"globals_defs.html":[1,1,1],
 "hash_8h.html":[1,0,0,0,9],
 "hash_8h_source.html":[1,0,0,0,9],
 "hierarchy.html":[0,2],
@@ -130,5 +132,6 @@ var NAVTREEINDEX0 =
 "type__traits_8h.html":[1,0,0,0,22],
 "type__traits_8h_source.html":[1,0,0,0,22],
 "utility_8h.html":[1,0,0,0,23],
+"utility_8h.html#afffb57327ec6a3519309ce91171ddad5":[1,0,0,0,23,2],
 "utility_8h_source.html":[1,0,0,0,23]
 };

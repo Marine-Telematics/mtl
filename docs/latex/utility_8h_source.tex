@@ -40,51 +40,58 @@
 \DoxyCodeLine{00076\ \ \ \ \ T\ *\_obj;}
 \DoxyCodeLine{00077\ \};}
 \DoxyCodeLine{00078\ }
-\DoxyCodeLine{00081\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ Fn>}
-\DoxyCodeLine{00082\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1final__action}{final\_action}}}
-\DoxyCodeLine{00083\ \{}
-\DoxyCodeLine{00084\ \ \ \ \ \textcolor{keyword}{static\_assert}(std::is\_invocable\_v<Fn>,\ \textcolor{stringliteral}{"{}Fn\ must\ be\ invocable"{}});}
-\DoxyCodeLine{00085\ }
-\DoxyCodeLine{00086\ \ \ \ \ Fn\ f;}
-\DoxyCodeLine{00087\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1final__action}{\string~final\_action}}()\ \{\ f();\ \}}
-\DoxyCodeLine{00088\ \};}
-\DoxyCodeLine{00089\ }
-\DoxyCodeLine{00102\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ Fn,\ \textcolor{keyword}{typename}\ Ret\ =\ final\_action<Fn>>}
-\DoxyCodeLine{00103\ [[nodiscard]]\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{utility_8h_a5e14ed377b76d2207590be48823fe80d}{defer}}(Fn\ \&\&f)\ -\/>\ Ret}
-\DoxyCodeLine{00104\ \{}
-\DoxyCodeLine{00105\ \ \ \ \ \textcolor{keywordflow}{return}\ \{f\};}
-\DoxyCodeLine{00106\ \}}
-\DoxyCodeLine{00107\ }
-\DoxyCodeLine{00109\ \textcolor{keyword}{inline}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{utility_8h_a78eb8cd3c6d971907a800ee593013c55}{to\_bcd}}(\textcolor{keyword}{const}\ uint8\_t\ value)\ -\/>\ uint8\_t}
-\DoxyCodeLine{00110\ \{}
-\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keyword}{const}\ uint8\_t\ tens\ \ =\ value\ /\ 10u;}
-\DoxyCodeLine{00112\ \ \ \ \ \textcolor{keyword}{const}\ uint8\_t\ units\ =\ value\ \%\ 10u;}
-\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keywordflow}{return}\ (uint8\_t)((tens\ <<\ 4u)\ |\ units);}
+\DoxyCodeLine{00080\ \textcolor{preprocessor}{\#define\ MTL\_BUILDER\_OBJECT\_WITH(name,\ type,\ member)\ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00081\ \textcolor{preprocessor}{\ \ \ \ auto\ with\_\#\#name(type\ const\ value)\ -\/>\ decltype(*this)\ \&\ \(\backslash\)}}
+\DoxyCodeLine{00082\ \textcolor{preprocessor}{\ \ \ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00083\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ this-\/>object().member\ =\ value;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00084\ \textcolor{preprocessor}{\ \ \ \ \ \ \ \ return\ *this;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}}
+\DoxyCodeLine{00085\ \textcolor{preprocessor}{\ \ \ \ \}}}
+\DoxyCodeLine{00086\ }
+\DoxyCodeLine{00089\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ Fn>}
+\DoxyCodeLine{00090\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1final__action}{final\_action}}}
+\DoxyCodeLine{00091\ \{}
+\DoxyCodeLine{00092\ \ \ \ \ \textcolor{keyword}{static\_assert}(std::is\_invocable\_v<Fn>,\ \textcolor{stringliteral}{"{}Fn\ must\ be\ invocable"{}});}
+\DoxyCodeLine{00093\ }
+\DoxyCodeLine{00094\ \ \ \ \ Fn\ f;}
+\DoxyCodeLine{00095\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1final__action}{\string~final\_action}}()\ \{\ f();\ \}}
+\DoxyCodeLine{00096\ \};}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00110\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ Fn,\ \textcolor{keyword}{typename}\ Ret\ =\ final\_action<Fn>>}
+\DoxyCodeLine{00111\ [[nodiscard]]\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{utility_8h_a5e14ed377b76d2207590be48823fe80d}{defer}}(Fn\ \&\&f)\ -\/>\ Ret}
+\DoxyCodeLine{00112\ \{}
+\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keywordflow}{return}\ \{f\};}
 \DoxyCodeLine{00114\ \}}
 \DoxyCodeLine{00115\ }
-\DoxyCodeLine{00117\ \textcolor{keyword}{inline}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{utility_8h_a78eb8cd3c6d971907a800ee593013c55}{to\_bcd}}(\textcolor{keyword}{const}\ uint16\_t\ value)\ -\/>\ uint16\_t}
+\DoxyCodeLine{00117\ \textcolor{keyword}{inline}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{utility_8h_a78eb8cd3c6d971907a800ee593013c55}{to\_bcd}}(\textcolor{keyword}{const}\ uint8\_t\ value)\ -\/>\ uint8\_t}
 \DoxyCodeLine{00118\ \{}
-\DoxyCodeLine{00119\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ thousands\ =\ value\ /\ 1000u;}
-\DoxyCodeLine{00120\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ hundreds\ \ =\ (value\ /\ 100u)\ \%\ 10u;}
-\DoxyCodeLine{00121\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ tens\ \ \ \ \ \ =\ (value\ /\ 10u)\ \%\ 10u;}
-\DoxyCodeLine{00122\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ units\ \ \ \ \ =\ value\ \%\ 10u;}
+\DoxyCodeLine{00119\ \ \ \ \ \textcolor{keyword}{const}\ uint8\_t\ tens\ \ =\ value\ /\ 10u;}
+\DoxyCodeLine{00120\ \ \ \ \ \textcolor{keyword}{const}\ uint8\_t\ units\ =\ value\ \%\ 10u;}
+\DoxyCodeLine{00121\ \ \ \ \ \textcolor{keywordflow}{return}\ (uint8\_t)((tens\ <<\ 4u)\ |\ units);}
+\DoxyCodeLine{00122\ \}}
 \DoxyCodeLine{00123\ }
-\DoxyCodeLine{00124\ \ \ \ \ \textcolor{keywordflow}{return}\ (uint16\_t)((thousands\ <<\ 12u)\ |\ (hundreds\ <<\ 8u)\ |\ (tens\ <<\ 4u)\ |\ units);}
-\DoxyCodeLine{00125\ \}}
-\DoxyCodeLine{00126\ }
-\DoxyCodeLine{00127\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
-\DoxyCodeLine{00128\ \textcolor{keyword}{auto}\ as\_bytes(T\ \&obj)\ -\/>\ std::span<uint8\_t>}
-\DoxyCodeLine{00129\ \{}
-\DoxyCodeLine{00130\ \ \ \ \ \textcolor{keywordflow}{return}\ \{\textcolor{keyword}{reinterpret\_cast<}uint8\_t\ *\textcolor{keyword}{>}(\&obj),\ \textcolor{keyword}{sizeof}(T)\};}
-\DoxyCodeLine{00131\ \}}
-\DoxyCodeLine{00132\ }
-\DoxyCodeLine{00133\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
-\DoxyCodeLine{00134\ \textcolor{keyword}{auto}\ as\_bytes(\textcolor{keyword}{const}\ T\ \&obj)\ -\/>\ std::span<const\ uint8\_t>}
-\DoxyCodeLine{00135\ \{}
-\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keywordflow}{return}\ \{\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const\ }uint8\_t\ *\textcolor{keyword}{>}(\&obj),\ \textcolor{keyword}{sizeof}(T)\};}
-\DoxyCodeLine{00137\ \}}
-\DoxyCodeLine{00138\ \}}
-\DoxyCodeLine{00139\ }
-\DoxyCodeLine{00140\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00125\ \textcolor{keyword}{inline}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{utility_8h_a78eb8cd3c6d971907a800ee593013c55}{to\_bcd}}(\textcolor{keyword}{const}\ uint16\_t\ value)\ -\/>\ uint16\_t}
+\DoxyCodeLine{00126\ \{}
+\DoxyCodeLine{00127\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ thousands\ =\ value\ /\ 1000u;}
+\DoxyCodeLine{00128\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ hundreds\ \ =\ (value\ /\ 100u)\ \%\ 10u;}
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ tens\ \ \ \ \ \ =\ (value\ /\ 10u)\ \%\ 10u;}
+\DoxyCodeLine{00130\ \ \ \ \ \textcolor{keyword}{const}\ uint16\_t\ units\ \ \ \ \ =\ value\ \%\ 10u;}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00132\ \ \ \ \ \textcolor{keywordflow}{return}\ (uint16\_t)((thousands\ <<\ 12u)\ |\ (hundreds\ <<\ 8u)\ |\ (tens\ <<\ 4u)\ |\ units);}
+\DoxyCodeLine{00133\ \}}
+\DoxyCodeLine{00134\ }
+\DoxyCodeLine{00135\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00136\ \textcolor{keyword}{auto}\ as\_bytes(T\ \&obj)\ -\/>\ std::span<uint8\_t>}
+\DoxyCodeLine{00137\ \{}
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordflow}{return}\ \{\textcolor{keyword}{reinterpret\_cast<}uint8\_t\ *\textcolor{keyword}{>}(\&obj),\ \textcolor{keyword}{sizeof}(T)\};}
+\DoxyCodeLine{00139\ \}}
+\DoxyCodeLine{00140\ }
+\DoxyCodeLine{00141\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00142\ \textcolor{keyword}{auto}\ as\_bytes(\textcolor{keyword}{const}\ T\ \&obj)\ -\/>\ std::span<const\ uint8\_t>}
+\DoxyCodeLine{00143\ \{}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keywordflow}{return}\ \{\textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const\ }uint8\_t\ *\textcolor{keyword}{>}(\&obj),\ \textcolor{keyword}{sizeof}(T)\};}
+\DoxyCodeLine{00145\ \}}
+\DoxyCodeLine{00146\ \}}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \textcolor{preprocessor}{\#endif}}
 
 \end{DoxyCode}

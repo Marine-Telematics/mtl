@@ -123,6 +123,11 @@ Classes</h2></td></tr>
 <tr class="memitem:mtl_3A_3Afinal_5Faction_3C_20Fn_20_3E" id="r_mtl_3A_3Afinal_5Faction_3C_20Fn_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmtl_1_1final__action.html">mtl::final_action&lt; Fn &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs a callable object at the end of the scope.  <a href="structmtl_1_1final__action.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Macros</h2></td></tr>
+<tr class="memitem:afffb57327ec6a3519309ce91171ddad5" id="r_afffb57327ec6a3519309ce91171ddad5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afffb57327ec6a3519309ce91171ddad5">MTL_BUILDER_OBJECT_WITH</a>(name,  type,  member)</td></tr>
+<tr class="memdesc:afffb57327ec6a3519309ce91171ddad5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Support macro to create "method chaining" functions in the format 'with_name(type value) -&gt; builder&lt;T&gt; &amp;'.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a5e14ed377b76d2207590be48823fe80d" id="r_a5e14ed377b76d2207590be48823fe80d"><td class="memTemplParams" colspan="2">template&lt;typename Fn, typename Ret = final_action&lt;Fn&gt;&gt; </td></tr>
@@ -148,7 +153,41 @@ MarineTelematics Template Library - (c) 2025 Marine Telematics</h2>
 <dl class="section author"><dt>Author</dt><dd>Gabriel Novalski (<a href="#" onclick="location.href='mai'+'lto:'+'gab'+'ri'+'el@'+'ma'+'rin'+'et'+'ele'+'ma'+'tic'+'s.'+'com'+'.b'+'r'; return false;">gabri<span class="obfuscator">.nosp@m.</span>el@m<span class="obfuscator">.nosp@m.</span>arine<span class="obfuscator">.nosp@m.</span>tele<span class="obfuscator">.nosp@m.</span>matic<span class="obfuscator">.nosp@m.</span>s.co<span class="obfuscator">.nosp@m.</span>m.br</a>) </dd></dl>
 <dl class="section date"><dt>Date</dt><dd>01-02-2026</dd></dl>
 <hr  />
- </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+ </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="afffb57327ec6a3519309ce91171ddad5" name="afffb57327ec6a3519309ce91171ddad5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afffb57327ec6a3519309ce91171ddad5">&#9670;&#160;</a></span>MTL_BUILDER_OBJECT_WITH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MTL_BUILDER_OBJECT_WITH</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>member</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">auto</span> with_##name(type <span class="keyword">const</span> value) -&gt; <span class="keyword">decltype</span>(*this) &amp; \</div>
+<div class="line">    {                                                       \</div>
+<div class="line">        this-&gt;object().member = value;                      \</div>
+<div class="line">        <span class="keywordflow">return</span> *<span class="keyword">this</span>;                                       \</div>
+<div class="line">    }</div>
+</div><!-- fragment -->
+<p>Support macro to create "method chaining" functions in the format 'with_name(type value) -&gt; builder&lt;T&gt; &amp;'. </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a5e14ed377b76d2207590be48823fe80d" name="a5e14ed377b76d2207590be48823fe80d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e14ed377b76d2207590be48823fe80d">&#9670;&#160;</a></span>defer()</h2>
 
@@ -183,7 +222,7 @@ template&lt;typename Fn, typename Ret = final_action&lt;Fn&gt;&gt; </div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordflow">return</span> _mutex_obj.with_lock([](<span class="keywordtype">int</span> &amp;val) { return ++val; });</div>
 <div class="line">}</div>
-<div class="ttc" id="autility_8h_html_a5e14ed377b76d2207590be48823fe80d"><div class="ttname"><a href="#a5e14ed377b76d2207590be48823fe80d">mtl::defer</a></div><div class="ttdeci">auto defer(Fn &amp;&amp;f) -&gt; Ret</div><div class="ttdoc">Runs a callable object at the end of the scope of the calle.</div><div class="ttdef"><b>Definition</b> utility.h:103</div></div>
+<div class="ttc" id="autility_8h_html_a5e14ed377b76d2207590be48823fe80d"><div class="ttname"><a href="#a5e14ed377b76d2207590be48823fe80d">mtl::defer</a></div><div class="ttdeci">auto defer(Fn &amp;&amp;f) -&gt; Ret</div><div class="ttdoc">Runs a callable object at the end of the scope of the calle.</div><div class="ttdef"><b>Definition</b> utility.h:111</div></div>
 </div><!-- fragment --> 
 </div>
 </div>

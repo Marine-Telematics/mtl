@@ -4,7 +4,8 @@ var indexSectionsWithContent =
   1: "abdefhlmoqrstv",
   2: "abcdefhilmoqrstu",
   3: "bcdefoprstuvw",
-  4: "2abcdfhilmnopstw"
+  4: "m",
+  5: "2abcdfhilmnopstw"
 };
 
 var indexSectionNames =
@@ -13,7 +14,8 @@ var indexSectionNames =
   1: "classes",
   2: "files",
   3: "functions",
-  4: "pages"
+  4: "defines",
+  5: "pages"
 };
 
 var indexSectionLabels =
@@ -22,6 +24,7 @@ var indexSectionLabels =
   1: "Classes",
   2: "Files",
   3: "Functions",
-  4: "Pages"
+  4: "Macros",
+  5: "Pages"
 };
 

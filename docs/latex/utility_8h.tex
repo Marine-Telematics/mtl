@@ -4,8 +4,7 @@
 {\ttfamily \#include $<$cstdint$>$}\newline
 {\ttfamily \#include $<$type\+\_\+traits$>$}\newline
 {\ttfamily \#include $<$utility$>$}\newline
-Include dependency graph for utility.\+h\+:
-\nopagebreak
+Include dependency graph for utility.\+h\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -19,6 +18,11 @@ class \mbox{\hyperlink{classmtl_1_1builder__object}{mtl\+::builder\+\_\+object$<
 \begin{DoxyCompactList}\small\item\em Base of the builder a class hands out while it is being configured\+: the object stays out of reach until {\ttfamily setup()}, which runs {\ttfamily T\+::setup(args...)} and returns it. \end{DoxyCompactList}\item 
 struct \mbox{\hyperlink{structmtl_1_1final__action}{mtl\+::final\+\_\+action$<$ Fn $>$}}
 \begin{DoxyCompactList}\small\item\em Runs a callable object at the end of the scope. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{utility_8h_afffb57327ec6a3519309ce91171ddad5}{MTL\+\_\+\+BUILDER\+\_\+\+OBJECT\+\_\+\+WITH}}(name,  type,  member)
+\begin{DoxyCompactList}\small\item\em Support macro to create "{}method chaining"{} functions in the format \textquotesingle{}with\+\_\+name(type value) -\/\texorpdfstring{$>$}{>} builder$<$\+T$>$ \&\textquotesingle{}. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Functions}
 \begin{DoxyCompactItemize}
 \item 
@@ -49,6 +53,30 @@ Gabriel Novalski (\href{mailto:gabriel@marinetelematics.com.br}{\texttt{gabriel@
 \end{DoxyDate}
 \DoxyHorRuler{0}
  
+
+\label{doc-define-members}
+\Hypertarget{utility_8h_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{utility_8h_afffb57327ec6a3519309ce91171ddad5}\index{utility.h@{utility.h}!MTL\_BUILDER\_OBJECT\_WITH@{MTL\_BUILDER\_OBJECT\_WITH}}
+\index{MTL\_BUILDER\_OBJECT\_WITH@{MTL\_BUILDER\_OBJECT\_WITH}!utility.h@{utility.h}}
+\doxysubsubsection{\texorpdfstring{MTL\_BUILDER\_OBJECT\_WITH}{MTL\_BUILDER\_OBJECT\_WITH}}
+{\footnotesize\ttfamily \label{utility_8h_afffb57327ec6a3519309ce91171ddad5} 
+\#define MTL\+\_\+\+BUILDER\+\_\+\+OBJECT\+\_\+\+WITH(\begin{DoxyParamCaption}\item[{}]{name}{, }\item[{}]{type}{, }\item[{}]{member}{}\end{DoxyParamCaption})}
+
+{\bfseries Value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{auto}\ with\_\#\#name(type\ \textcolor{keyword}{const}\ value)\ -\/>\ \textcolor{keyword}{decltype}(*this)\ \&\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ this-\/>object().member\ =\ value;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Support macro to create "{}method chaining"{} functions in the format \textquotesingle{}with\+\_\+name(type value) -\/\texorpdfstring{$>$}{>} builder$<$\+T$>$ \&\textquotesingle{}. 
+
+
 
 \label{doc-func-members}
 \Hypertarget{utility_8h_doc-func-members}
