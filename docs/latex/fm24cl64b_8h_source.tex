@@ -12,7 +12,7 @@
 \DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <cstdint>}}
 \DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ <cstring>}}
 \DoxyCodeLine{00018\ }
-\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ "{}../interface/i2c.h"{}}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{i2c_8h}{../interface/i2c.h}}"{}}}
 \DoxyCodeLine{00020\ }
 \DoxyCodeLine{00021\ \textcolor{keyword}{namespace\ }mtl}
 \DoxyCodeLine{00022\ \{}
@@ -23,10 +23,10 @@
 \DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ address\ START\_ADDR\ =\ 0x0000u;}
 \DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ address\ END\_ADDR\ \ \ =\ 0x1fffu;}
 \DoxyCodeLine{00029\ }
-\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1fm24cl64b_1_1device__select}{device\_select}}}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{struct\ }device\_select}
 \DoxyCodeLine{00031\ \ \ \ \ \{}
 \DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ \_a2,\ \_a1,\ \_a0;}
-\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1fm24cl64b_1_1device__select}{device\_select}}(\textcolor{keyword}{const}\ i2c::addr\_type\ bin)}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ device\_select(\textcolor{keyword}{const}\ i2c::addr\_type\ bin)}
 \DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ :\ \_a2(bin\ \&\ 0b100),\ \_a1(bin\ \&\ 0b010),\ \_a0(bin\ \&\ 0b001)}
 \DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \{}
 \DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \}}
@@ -44,10 +44,10 @@
 \DoxyCodeLine{00048\ \textcolor{keyword}{class\ }fm24cl64b\_impl;}
 \DoxyCodeLine{00049\ }
 \DoxyCodeLine{00052\ \textcolor{keyword}{template}<>}
-\DoxyCodeLine{00053\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl}}<void>\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structmtl_1_1fm24cl64b}{fm24cl64b}}}
+\DoxyCodeLine{00053\ \textcolor{keyword}{class\ }fm24cl64b\_impl<void>\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structmtl_1_1fm24cl64b}{fm24cl64b}}}
 \DoxyCodeLine{00054\ \{\ \ \ }
 \DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00056\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structmtl_1_1fm24cl64b_1_1device__select}{device\_select}}\ sel)\ :\ \_i2c\_addr(get\_addr(sel))\ \{\}}
+\DoxyCodeLine{00056\ \ \ \ \ fm24cl64b\_impl(\textcolor{keyword}{const}\ \mbox{\hyperlink{structmtl_1_1fm24cl64b_1_1device__select}{device\_select}}\ sel)\ :\ \_i2c\_addr(get\_addr(sel))\ \{\}}
 \DoxyCodeLine{00057\ }
 \DoxyCodeLine{00059\ }
 \DoxyCodeLine{00060\ \ \ \ \ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T,\ \textcolor{keyword}{typename}\ Fn>}
@@ -90,17 +90,17 @@
 \DoxyCodeLine{00097\ \};}
 \DoxyCodeLine{00098\ }
 \DoxyCodeLine{00099\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ Bus>}
-\DoxyCodeLine{00100\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl}}\ :\ \textcolor{keyword}{private}\ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl}}<>}
+\DoxyCodeLine{00100\ \textcolor{keyword}{class\ }fm24cl64b\_impl\ :\ \textcolor{keyword}{private}\ fm24cl64b\_impl<>}
 \DoxyCodeLine{00101\ \{}
 \DoxyCodeLine{00102\ \ \ \ \ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00103\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl}}(Bus\ \&bus,\ \textcolor{keyword}{const}\ device\_select\ sel)}
-\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl<>}}(sel),\ \_bus(bus)\ \{\ \}}
+\DoxyCodeLine{00103\ \ \ \ \ fm24cl64b\_impl(Bus\ \&bus,\ \textcolor{keyword}{const}\ device\_select\ sel)}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ :\ fm24cl64b\_impl<>(sel),\ \_bus(bus)\ \{\ \}}
 \DoxyCodeLine{00105\ \ \ \ \ }
 \DoxyCodeLine{00106\ \ \ \ \ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
 \DoxyCodeLine{00107\ \ \ \ \ \textcolor{keyword}{auto}\ write(\textcolor{keyword}{const}\ address\ addr,\ \textcolor{keyword}{const}\ T\ \&obj)}
 \DoxyCodeLine{00108\ \ \ \ \ \{}
 \DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ sender\ =\ [\&]\ (\textcolor{keyword}{auto}\ \&m)\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_bus.write(m);\ \};}
-\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl<>::write}}(addr,\ obj,\ sender);}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ fm24cl64b\_impl<>::write(addr,\ obj,\ sender);}
 \DoxyCodeLine{00111\ \ \ \ \ \}}
 \DoxyCodeLine{00112\ }
 \DoxyCodeLine{00113\ \ \ \ \ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
@@ -109,8 +109,8 @@
 \DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ sender\ =\ [\&]\ (\textcolor{keyword}{auto}\ \&m)\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_bus.write(m);\ \};}
 \DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ reader\ =\ [\&]\ (\textcolor{keyword}{auto}\ \&m)\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_bus.read(m);\ \};}
 \DoxyCodeLine{00118\ }
-\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl<>::point\_to\_addr}}(addr,\ sender);}
-\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1fm24cl64b__impl}{fm24cl64b\_impl<>::read}}(obj\_out,\ reader);}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ fm24cl64b\_impl<>::point\_to\_addr(addr,\ sender);}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ fm24cl64b\_impl<>::read(obj\_out,\ reader);}
 \DoxyCodeLine{00121\ \ \ \ \ \}}
 \DoxyCodeLine{00122\ \ \ \ \ }
 \DoxyCodeLine{00123\ \ \ \ \ \textcolor{keyword}{private}:}

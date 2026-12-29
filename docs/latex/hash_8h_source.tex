@@ -16,7 +16,7 @@
 \DoxyCodeLine{00023\ \{}
 \DoxyCodeLine{00024\ \textcolor{keyword}{namespace\ }detail\_fnv1a}
 \DoxyCodeLine{00025\ \{}
-\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ T\ Basis,\ T\ Prime>\ \textcolor{keyword}{constexpr}\ T\ \mbox{\hyperlink{hash_8h_a2a2649573fbc471a827a2e6d4ab72705}{fnv1a}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{mtl::string\_view}}\ s)}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ T\ Basis,\ T\ Prime>\ \textcolor{keyword}{constexpr}\ T\ \mbox{\hyperlink{hash_8h_a2a2649573fbc471a827a2e6d4ab72705}{fnv1a}}(\textcolor{keyword}{const}\ mtl::string\_view\ s)}
 \DoxyCodeLine{00034\ \ \ \ \ \{}
 \DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ T\ hash\ =\ Basis;\ \textcolor{comment}{//\ offset\ basis}}
 \DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ c\ :\ s)}
@@ -30,14 +30,14 @@
 \DoxyCodeLine{00044\ \ \ \ \ \}}
 \DoxyCodeLine{00045\ \}}
 \DoxyCodeLine{00046\ }
-\DoxyCodeLine{00048\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{hash_8h_ab77378575eeb38bd160e2a077504e688}{fnv1a\_32}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{mtl::string\_view}}\ s)\ -\/>\ uint32\_t}
+\DoxyCodeLine{00048\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{hash_8h_ab77378575eeb38bd160e2a077504e688}{fnv1a\_32}}(\textcolor{keyword}{const}\ mtl::string\_view\ s)\ -\/>\ uint32\_t}
 \DoxyCodeLine{00049\ \{}
-\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordflow}{return}\ detail\_fnv1a::fnv1a<uint32\_t,\ 0x811c9dc5u,\ 0x01000193u>(s);}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{hash_8h_a2a2649573fbc471a827a2e6d4ab72705}{detail\_fnv1a::fnv1a<uint32\_t,\ 0x811c9dc5u,\ 0x01000193u>}}(s);}
 \DoxyCodeLine{00051\ \}}
 \DoxyCodeLine{00052\ }
-\DoxyCodeLine{00054\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{hash_8h_a274176992794c10e24ddb0b36fc74237}{fnv1a\_64}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{mtl::string\_view}}\ s)\ -\/>\ uint64\_t}
+\DoxyCodeLine{00054\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{hash_8h_a274176992794c10e24ddb0b36fc74237}{fnv1a\_64}}(\textcolor{keyword}{const}\ mtl::string\_view\ s)\ -\/>\ uint64\_t}
 \DoxyCodeLine{00055\ \{}
-\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordflow}{return}\ detail\_fnv1a::fnv1a<uint64\_t,\ 0xcbf29ce484222325ull,\ 0x00000100000001b3ull>(s);}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{hash_8h_a2a2649573fbc471a827a2e6d4ab72705}{detail\_fnv1a::fnv1a<uint64\_t,\ 0xcbf29ce484222325ull,\ 0x00000100000001b3ull>}}(s);}
 \DoxyCodeLine{00057\ \}}
 \DoxyCodeLine{00058\ \}}
 \DoxyCodeLine{00059\ }

@@ -50,7 +50,7 @@
 \DoxyCodeLine{00054\ \textcolor{comment}{//\ Data\ Length\ Code(DLC)\ is\ the\ standard\ term\ for\ CAN\ \_data\ length.}}
 \DoxyCodeLine{00055\ \textcolor{keyword}{inline}\ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ size\_type\ max\_dlc\ =\ 8u;}
 \DoxyCodeLine{00056\ }
-\DoxyCodeLine{00057\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1can_1_1message}{message}}}
+\DoxyCodeLine{00057\ \textcolor{keyword}{struct\ }message}
 \DoxyCodeLine{00058\ \{}
 \DoxyCodeLine{00059\ \ \ \ \ id\_type\ \_identifier\ =\ 0x00;}
 \DoxyCodeLine{00060\ }
@@ -59,15 +59,15 @@
 \DoxyCodeLine{00063\ \ \ \ \ size\_type\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_dlc\ =\ 0u;}
 \DoxyCodeLine{00064\ \ \ \ \ std::array<data\_type,\ max\_dlc>\ \_data\{\};}
 \DoxyCodeLine{00065\ }
-\DoxyCodeLine{00066\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1can_1_1message}{message}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00066\ \ \ \ \ message()\ =\ \textcolor{keywordflow}{default};}
 \DoxyCodeLine{00067\ }
-\DoxyCodeLine{00068\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1can_1_1message}{message}}(\textcolor{keyword}{const}\ id\_type\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ ext,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ len,\ \textcolor{keyword}{const}\ data\_type\ *payload)}
+\DoxyCodeLine{00068\ \ \ \ \ message(\textcolor{keyword}{const}\ id\_type\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ ext,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ len,\ \textcolor{keyword}{const}\ data\_type\ *payload)}
 \DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ :\ \_identifier(\textcolor{keywordtype}{id}),\ \_extended(ext),\ \_dlc(len)}
 \DoxyCodeLine{00070\ \ \ \ \ \{}
 \DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i\ =\ 0;\ i\ <\ len;\ ++i)\ \{\ this-\/>\_data[i]\ =\ payload[i];\ \}}
 \DoxyCodeLine{00072\ \ \ \ \ \}}
 \DoxyCodeLine{00073\ }
-\DoxyCodeLine{00074\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1can_1_1message}{message}}(\textcolor{keyword}{const}\ id\_type\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ ext,\ \textcolor{keyword}{const}\ std::span<const\ data\_type>\ payload)}
+\DoxyCodeLine{00074\ \ \ \ \ message(\textcolor{keyword}{const}\ id\_type\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ ext,\ \textcolor{keyword}{const}\ std::span<const\ data\_type>\ payload)}
 \DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ :\ \_identifier(\textcolor{keywordtype}{id}),\ \_extended(ext),\ \_dlc(payload.size())}
 \DoxyCodeLine{00076\ \ \ \ \ \{}
 \DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i\ =\ 0;\ i\ <\ payload.size();\ ++i)\ \{\ this-\/>\_data[i]\ =\ payload[i];\ \}}

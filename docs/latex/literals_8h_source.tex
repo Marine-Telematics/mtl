@@ -14,12 +14,12 @@
 \DoxyCodeLine{00019\ \{}
 \DoxyCodeLine{00020\ \textcolor{keyword}{namespace\ }private\_literals}
 \DoxyCodeLine{00021\ \{}
-\DoxyCodeLine{00022\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1time__literals_1_1private__literals_1_1base}{base}}}
+\DoxyCodeLine{00022\ \textcolor{keyword}{struct\ }base}
 \DoxyCodeLine{00023\ \{}
 \DoxyCodeLine{00024\ \ \ \ \ uint32\_t\ \_val;}
 \DoxyCodeLine{00025\ }
 \DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{operator}\ uint32\_t()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \_val;\ \}}
-\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1private__literals_1_1base}{base}}(uint32\_t\ v)\ :\ \_val(v)\ \{\}}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{constexpr}\ base(uint32\_t\ v)\ :\ \_val(v)\ \{\}}
 \DoxyCodeLine{00028\ \};}
 \DoxyCodeLine{00029\ \}}
 \DoxyCodeLine{00030\ }
@@ -52,25 +52,25 @@
 \DoxyCodeLine{00057\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ hz::period\_s()\ const\ -\/>\ s\ \{\ \textcolor{keywordflow}{return}\ s(1u\ /\ this-\/>\_val);\ \}}
 \DoxyCodeLine{00058\ }
 \DoxyCodeLine{00059\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ ms::frequency()\ const\ -\/>\ hz\ \{\ \textcolor{keywordflow}{return}\ hz(1000u\ /\ this-\/>\_val);\ \}}
-\DoxyCodeLine{00060\ \textcolor{keyword}{constexpr}\ ms::operator\ s()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ s(this-\/>\_val\ /\ 1000u);\ \}}
+\DoxyCodeLine{00060\ \textcolor{keyword}{constexpr}\ ms::operator\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1s}{s}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1s}{s}}(this-\/>\_val\ /\ 1000u);\ \}}
 \DoxyCodeLine{00061\ }
-\DoxyCodeLine{00062\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ s::frequency()\ const\ -\/>\ hz\ \{\ \textcolor{keywordflow}{return}\ hz(1u\ /\ this-\/>\_val);\ \}}
-\DoxyCodeLine{00063\ \textcolor{keyword}{constexpr}\ s::operator\ ms()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ms(this-\/>\_val\ *\ 1000u);\ \}}
+\DoxyCodeLine{00062\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ s::frequency()\ const\ -\/>\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1hz}{hz}}\ \{\ \textcolor{keywordflow}{return}\ hz(1u\ /\ this-\/>\_val);\ \}}
+\DoxyCodeLine{00063\ \textcolor{keyword}{constexpr}\ s::operator\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1ms}{ms}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1ms}{ms}}(this-\/>\_val\ *\ 1000u);\ \}}
 \DoxyCodeLine{00064\ \}}
 \DoxyCodeLine{00065\ }
-\DoxyCodeLine{00066\ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1hz}{mtl::time\_literals::hz}}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_hz(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)}
+\DoxyCodeLine{00066\ \textcolor{keyword}{constexpr}\ mtl::time\_literals::hz\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_hz(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)}
 \DoxyCodeLine{00067\ \{}
-\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1hz}{mtl::time\_literals::hz}}(\textcolor{keyword}{static\_cast<}uint32\_t\textcolor{keyword}{>}(v));}
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordflow}{return}\ mtl::time\_literals::hz(\textcolor{keyword}{static\_cast<}uint32\_t\textcolor{keyword}{>}(v));}
 \DoxyCodeLine{00069\ \}}
 \DoxyCodeLine{00070\ }
-\DoxyCodeLine{00071\ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1ms}{mtl::time\_literals::ms}}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_ms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)}
+\DoxyCodeLine{00071\ \textcolor{keyword}{constexpr}\ mtl::time\_literals::ms\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_ms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)}
 \DoxyCodeLine{00072\ \{}
-\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1ms}{mtl::time\_literals::ms}}(\textcolor{keyword}{static\_cast<}uint32\_t\textcolor{keyword}{>}(v));}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordflow}{return}\ mtl::time\_literals::ms(\textcolor{keyword}{static\_cast<}uint32\_t\textcolor{keyword}{>}(v));}
 \DoxyCodeLine{00074\ \}}
 \DoxyCodeLine{00075\ }
-\DoxyCodeLine{00076\ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1s}{mtl::time\_literals::s}}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_s(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)}
+\DoxyCodeLine{00076\ \textcolor{keyword}{constexpr}\ mtl::time\_literals::s\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_s(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)}
 \DoxyCodeLine{00077\ \{}
-\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structmtl_1_1time__literals_1_1s}{mtl::time\_literals::s}}(\textcolor{keyword}{static\_cast<}uint32\_t\textcolor{keyword}{>}(v));}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordflow}{return}\ mtl::time\_literals::s(\textcolor{keyword}{static\_cast<}uint32\_t\textcolor{keyword}{>}(v));}
 \DoxyCodeLine{00079\ \}}
 \DoxyCodeLine{00080\ }
 \DoxyCodeLine{00082\ }
@@ -79,14 +79,14 @@
 \DoxyCodeLine{00085\ \textcolor{keyword}{namespace\ }private\_literals}
 \DoxyCodeLine{00086\ \{}
 \DoxyCodeLine{00087\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T\ =\ \textcolor{keywordtype}{float}>}
-\DoxyCodeLine{00088\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1electric__literals_1_1private__literals_1_1base}{base}}}
+\DoxyCodeLine{00088\ \textcolor{keyword}{struct\ }base}
 \DoxyCodeLine{00089\ \{}
 \DoxyCodeLine{00090\ \ \ \ \ \textcolor{keyword}{using\ }und\_t\ =\ T;}
 \DoxyCodeLine{00091\ }
 \DoxyCodeLine{00092\ \ \ \ \ und\_t\ \_val;}
 \DoxyCodeLine{00093\ }
 \DoxyCodeLine{00094\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{operator}\ und\_t()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \_val;\ \}}
-\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1private__literals_1_1base}{base}}(und\_t\ v)\ :\ \_val(v)\ \{\}}
+\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keyword}{constexpr}\ base(und\_t\ v)\ :\ \_val(v)\ \{\}}
 \DoxyCodeLine{00096\ \};}
 \DoxyCodeLine{00097\ \}}
 \DoxyCodeLine{00098\ }
@@ -122,37 +122,37 @@
 \DoxyCodeLine{00128\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v)\ /\ 1'000.f;}
 \DoxyCodeLine{00129\ \}}
 \DoxyCodeLine{00130\ }
-\DoxyCodeLine{00131\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_uV(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1V}{mtl::electric\_literals::V}}}
+\DoxyCodeLine{00131\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_uV(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::V}
 \DoxyCodeLine{00132\ \{}
 \DoxyCodeLine{00133\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v)\ /\ 1'000'000.f;}
 \DoxyCodeLine{00134\ \}}
 \DoxyCodeLine{00135\ }
-\DoxyCodeLine{00136\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_A(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1A}{mtl::electric\_literals::A}}}
+\DoxyCodeLine{00136\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_A(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::A}
 \DoxyCodeLine{00137\ \{}
 \DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v);}
 \DoxyCodeLine{00139\ \}}
 \DoxyCodeLine{00140\ }
-\DoxyCodeLine{00141\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_mA(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1A}{mtl::electric\_literals::A}}}
+\DoxyCodeLine{00141\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_mA(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::A}
 \DoxyCodeLine{00142\ \{}
 \DoxyCodeLine{00143\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v)\ /\ 1'000.f;}
 \DoxyCodeLine{00144\ \}}
 \DoxyCodeLine{00145\ }
-\DoxyCodeLine{00146\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_uA(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1A}{mtl::electric\_literals::A}}}
+\DoxyCodeLine{00146\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_uA(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::A}
 \DoxyCodeLine{00147\ \{}
 \DoxyCodeLine{00148\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v)\ /\ 1'000'000.f;}
 \DoxyCodeLine{00149\ \}}
 \DoxyCodeLine{00150\ }
-\DoxyCodeLine{00151\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_kOhms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1Ohms}{mtl::electric\_literals::Ohms}}}
+\DoxyCodeLine{00151\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_kOhms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::Ohms}
 \DoxyCodeLine{00152\ \{}
 \DoxyCodeLine{00153\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v)\ *\ 1000.f;}
 \DoxyCodeLine{00154\ \}}
 \DoxyCodeLine{00155\ }
-\DoxyCodeLine{00156\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_Ohms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1Ohms}{mtl::electric\_literals::Ohms}}}
+\DoxyCodeLine{00156\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_Ohms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::Ohms}
 \DoxyCodeLine{00157\ \{}
 \DoxyCodeLine{00158\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v);}
 \DoxyCodeLine{00159\ \}}
 \DoxyCodeLine{00160\ }
-\DoxyCodeLine{00161\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_mOhms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ \mbox{\hyperlink{structmtl_1_1electric__literals_1_1Ohms}{mtl::electric\_literals::Ohms}}}
+\DoxyCodeLine{00161\ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\ \_mOhms(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ v)\ -\/>\ mtl::electric\_literals::Ohms}
 \DoxyCodeLine{00162\ \{}
 \DoxyCodeLine{00163\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}mtl::electric\_literals::private\_literals::base<>::und\_t\textcolor{keyword}{>}(v)\ /\ 1000.f;}
 \DoxyCodeLine{00164\ \}}

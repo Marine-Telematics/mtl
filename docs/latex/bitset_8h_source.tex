@@ -13,7 +13,7 @@
 \DoxyCodeLine{00017\ }
 \DoxyCodeLine{00018\ \textcolor{keyword}{namespace\ }mtl}
 \DoxyCodeLine{00019\ \{}
-\DoxyCodeLine{00020\ \textcolor{keyword}{template}<\textcolor{keywordtype}{size\_t}\ N\ =\ 0u>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1bitset}{bitset}}}
+\DoxyCodeLine{00020\ \textcolor{keyword}{template}<\textcolor{keywordtype}{size\_t}\ N\ =\ 0u>\ \textcolor{keyword}{class\ }bitset}
 \DoxyCodeLine{00021\ \{}
 \DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{public}:}
 \DoxyCodeLine{00023\ \ \ \ \ \textcolor{keyword}{using\ }value\_type\ =}
@@ -25,7 +25,7 @@
 \DoxyCodeLine{00029\ \ \ \ \ \textcolor{keyword}{static\_assert}(N\ >\ 0,\ \ \ \textcolor{stringliteral}{"{}bitset<N>:\ N\ must\ be\ >\ 0"{}});}
 \DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{static\_assert}(N\ <=\ 64,\ \textcolor{stringliteral}{"{}bitset<N>:\ N\ >\ 64u\ not\ supported"{}});}
 \DoxyCodeLine{00031\ }
-\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1bitset}{bitset}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ bitstring)}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{constexpr}\ bitset(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ bitstring)}
 \DoxyCodeLine{00033\ \ \ \ \ \{}
 \DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ bit\_index\ =\ 0;}
 \DoxyCodeLine{00035\ }
@@ -54,19 +54,19 @@
 \DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{classmtl_1_1bitset_aafa7efd0520c87d529006cdb5f941b2d}{value}}()\ const\ -\/>\ value\_type\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_val;\ \}}
 \DoxyCodeLine{00060\ \ \ \ \ }
 \DoxyCodeLine{00061\ \ \ \ \ \textcolor{comment}{//\ proxy\ for\ bit\ assign\ operations\ \`{}bitset[N]\ =\ true;`}}
-\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1bitset_1_1bit__ref}{bit\_ref}}}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keyword}{struct\ }bit\_ref}
 \DoxyCodeLine{00063\ \ \ \ \ \{}
 \DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ value\_type\&\ \_word;}
 \DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ value\_type\ \ \_mask;}
 \DoxyCodeLine{00066\ }
-\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1bitset_1_1bit__ref}{bit\_ref}}(value\_type\ \&w,\ value\_type\ m)\ :\ \_word(w),\ \_mask(m)\ \{\}}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ bit\_ref(value\_type\ \&w,\ value\_type\ m)\ :\ \_word(w),\ \_mask(m)\ \{\}}
 \DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ }
-\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ operator=(\textcolor{keyword}{const}\ \mbox{\hyperlink{structmtl_1_1bitset_1_1bit__ref}{bit\_ref}}\&\ other)\ -\/>\ \mbox{\hyperlink{structmtl_1_1bitset_1_1bit__ref}{bit\_ref}}\&}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ operator=(\textcolor{keyword}{const}\ bit\_ref\&\ other)\ -\/>\ bit\_ref\&}
 \DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \{}
 \DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this}\ =\ \textcolor{keyword}{static\_cast<}\textcolor{keywordtype}{bool}\textcolor{keyword}{>}(other);}
 \DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \}}
 \DoxyCodeLine{00073\ }
-\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ operator=(\textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classmtl_1_1bitset_aafa7efd0520c87d529006cdb5f941b2d}{value}})\ -\/>\ \mbox{\hyperlink{structmtl_1_1bitset_1_1bit__ref}{bit\_ref}}\&}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ operator=(\textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classmtl_1_1bitset_aafa7efd0520c87d529006cdb5f941b2d}{value}})\ -\/>\ bit\_ref\&}
 \DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \{}
 \DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classmtl_1_1bitset_aafa7efd0520c87d529006cdb5f941b2d}{value}})\ this-\/>\_word\ |=\ this-\/>\_mask;}
 \DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ this-\/>\_word\ \&=\ \string~this-\/>\_mask;}

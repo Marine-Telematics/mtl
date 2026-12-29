@@ -1,4 +1,4 @@
 var aligned__storage_8h =
 [
-    [ "mtl::aligned_storage< T, B >", "classmtl_1_1aligned__storage.html", "classmtl_1_1aligned__storage" ]
+    [ "mtl::aligned_storage&lt; T, B &gt;", "classmtl_1_1aligned__storage.html", null ]
 ];

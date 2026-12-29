@@ -14,41 +14,41 @@
 \DoxyCodeLine{00018\ \textcolor{keyword}{namespace\ }mtl}
 \DoxyCodeLine{00019\ \{}
 \DoxyCodeLine{00020\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ E>}
-\DoxyCodeLine{00021\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1err}{err}}}
+\DoxyCodeLine{00021\ \textcolor{keyword}{struct\ }err}
 \DoxyCodeLine{00022\ \{}
 \DoxyCodeLine{00023\ \ \ \ \ E\ \_value;}
-\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1err}{err}}()\ =\ \textcolor{keywordflow}{default};}
-\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1err}{err}}(E\&\&\ e)\ :\ \_value(e)\ \{\};}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{constexpr}\ err()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{constexpr}\ err(E\&\&\ e)\ :\ \_value(e)\ \{\};}
 \DoxyCodeLine{00026\ \};}
 \DoxyCodeLine{00027\ }
 \DoxyCodeLine{00028\ }
 \DoxyCodeLine{00029\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T,\ \textcolor{keyword}{typename}\ E>}
-\DoxyCodeLine{00030\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1result}{result}}}
+\DoxyCodeLine{00030\ \textcolor{keyword}{class\ }result}
 \DoxyCodeLine{00031\ \{}
 \DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{public}:}
 \DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{using\ }ok\_type\ \ =\ T;}
-\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{structmtl_1_1err}{err\_type}}\ =\ \mbox{\hyperlink{structmtl_1_1err}{mtl::err<E>}};}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{using\ }err\_type\ =\ \mbox{\hyperlink{structmtl_1_1err}{mtl::err<E>}};}
 \DoxyCodeLine{00035\ }
 \DoxyCodeLine{00036\ \ \ \ \ \textcolor{keyword}{template}<\textcolor{keyword}{class\ }...Args>}
-\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1result}{result}}(Args\&\&...args)}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{constexpr}\ result(Args\&\&...args)}
 \DoxyCodeLine{00038\ \ \ \ \ \{}
 \DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ this-\/>\_ok\ =\ \textcolor{keyword}{true};}
 \DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ (\&this-\/>\_value.\_ok)\ T(std::forward<Args>(args)...);}
 \DoxyCodeLine{00041\ \ \ \ \ \}}
 \DoxyCodeLine{00042\ }
-\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1result}{result}}(ok\_type\ \&\&val)}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{constexpr}\ result(ok\_type\ \&\&val)}
 \DoxyCodeLine{00044\ \ \ \ \ \{}
 \DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ this-\/>\_ok\ =\ \textcolor{keyword}{true};}
 \DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ this-\/>\_value.\_ok\ =\ std::move(val);}
 \DoxyCodeLine{00047\ \ \ \ \ \}}
 \DoxyCodeLine{00048\ }
-\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1result}{result}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structmtl_1_1err}{err\_type}}\ \&e)}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keyword}{constexpr}\ result(\textcolor{keyword}{const}\ err\_type\ \&e)}
 \DoxyCodeLine{00050\ \ \ \ \ \{}
 \DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ this-\/>\_ok\ =\ \textcolor{keyword}{false};}
 \DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ this-\/>\_value.\_err\ =\ e;}
 \DoxyCodeLine{00053\ \ \ \ \ \}}
 \DoxyCodeLine{00054\ }
-\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1result}{result}}(\mbox{\hyperlink{structmtl_1_1err}{err\_type}}\ \&\&e)}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{constexpr}\ result(err\_type\ \&\&e)}
 \DoxyCodeLine{00056\ \ \ \ \ \{}
 \DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ this-\/>\_ok\ =\ \textcolor{keyword}{false};}
 \DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ this-\/>\_value.\_err\ =\ std::move(e);}
@@ -60,15 +60,15 @@
 \DoxyCodeLine{00064\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ ok()\ -\/>\ ok\_type\&\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_value.\_ok;\ \}}
 \DoxyCodeLine{00065\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ ok()\ \textcolor{keyword}{const}\ -\/>\ \textcolor{keyword}{const}\ ok\_type\&\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_value.\_ok;\ \}}
 \DoxyCodeLine{00066\ }
-\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{structmtl_1_1err}{err}}()\ -\/>\ \mbox{\hyperlink{structmtl_1_1err}{err\_type}}\&\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_value.\_err;\ \}}
-\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ \mbox{\hyperlink{structmtl_1_1err}{err}}()\ \textcolor{keyword}{const}\ -\/>\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structmtl_1_1err}{err\_type}}\&\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_value.\_err;\ \}}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ err()\ -\/>\ err\_type\&\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_value.\_err;\ \}}
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ err()\ \textcolor{keyword}{const}\ -\/>\ \textcolor{keyword}{const}\ err\_type\&\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_value.\_err;\ \}}
 \DoxyCodeLine{00069\ }
 \DoxyCodeLine{00070\ \ \ \ \ \textcolor{keyword}{private}:}
 \DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordtype}{bool}\ \_ok\ =\ \textcolor{keyword}{false};}
 \DoxyCodeLine{00072\ }
 \DoxyCodeLine{00073\ \ \ \ \ \textcolor{keyword}{union}}
 \DoxyCodeLine{00074\ \ \ \ \ \{}
-\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structmtl_1_1err}{err\_type}}\ \_err;}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ err\_type\ \_err;}
 \DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ ok\_type\ \_ok;}
 \DoxyCodeLine{00077\ \ \ \ \ \}\ \_value;}
 \DoxyCodeLine{00078\ \};}

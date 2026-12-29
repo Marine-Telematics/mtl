@@ -9,11 +9,11 @@
 \DoxyCodeLine{00024\ }
 \DoxyCodeLine{00025\ \textcolor{preprocessor}{\#include\ <cstddef>}}
 \DoxyCodeLine{00026\ }
-\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#include\ "{}../algorithm.h"{}}}
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{algorithm_8h}{../algorithm.h}}"{}}}
 \DoxyCodeLine{00028\ \textcolor{preprocessor}{\#include\ "{}../array.h"{}}}
 \DoxyCodeLine{00029\ \textcolor{preprocessor}{\#include\ "{}../math.h"{}}}
-\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#include\ "{}../math\_constants.h"{}}}
-\DoxyCodeLine{00031\ \textcolor{preprocessor}{\#include\ "{}../type\_traits.h"{}}}
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{math__constants_8h}{../math\_constants.h}}"{}}}
+\DoxyCodeLine{00031\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{type__traits_8h}{../type\_traits.h}}"{}}}
 \DoxyCodeLine{00032\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{defs_8h}{defs.h}}"{}}}
 \DoxyCodeLine{00033\ }
 \DoxyCodeLine{00034\ \textcolor{keyword}{namespace\ }mtl::filter}
@@ -21,11 +21,11 @@
 \DoxyCodeLine{00036\ \textcolor{comment}{//\ Butterworth\ Low\ Pass\ Filter\ (LPF)\ class\ template}}
 \DoxyCodeLine{00037\ \textcolor{comment}{//\ Order:\ 1\ to\ 4}}
 \DoxyCodeLine{00038\ \textcolor{keyword}{template}\ <order\ Order,\ \textcolor{keyword}{typename}\ T\ =\ \textcolor{keywordtype}{float}>}
-\DoxyCodeLine{00039\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1filter_1_1butterworth__lpf}{butterworth\_lpf}}}
+\DoxyCodeLine{00039\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1filter_1_1butterworth__lpf_acef46e02d969bf8c18eb095cb2e6638e}{butterworth\_lpf}}}
 \DoxyCodeLine{00040\ \{}
 \DoxyCodeLine{00041\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ order\ ORDER\ =\ Order;}
 \DoxyCodeLine{00042\ }
-\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{float}\ PI\ =\ \mbox{\hyperlink{structmtl_1_1math__constants}{math\_constants<T>::pi}};}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{float}\ PI\ =\ math\_constants<T>::pi;}
 \DoxyCodeLine{00044\ }
 \DoxyCodeLine{00045\ \ \ \ \ T\ \_wc\ =\ T\{0\};\ \textcolor{comment}{//\ [rad/s]\ \ Cut-\/off\ frequency}}
 \DoxyCodeLine{00046\ \ \ \ \ T\ \_t\ \ =\ T\{1\};\ \textcolor{comment}{//\ [s]\ Sample\ time,\ default\ to\ 1\ second}}
