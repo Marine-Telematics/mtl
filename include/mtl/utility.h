@@ -14,9 +14,68 @@
 #include <span>
 #include <cstdint>
 #include <type_traits>
+#include <utility>
 
 namespace mtl
 {
+/// @brief Base of the builder a class hands out while it is being configured: the object stays out of
+/// reach until `setup()`, which runs `T::setup(args...)` and returns it.
+/// @note The derived builder carries the configuration methods and reaches the object through `object()`.
+/// `T` keeps its `setup()` private and declares `friend class mtl::builder_object<T>`.
+///
+/// @code
+/// class adc
+/// {
+///     public:
+///     class builder : public mtl::builder_object<adc>
+///     {
+///         public:
+///         using builder_object::builder_object;
+///
+///         auto with_bus(spi &bus) -> builder &
+///         {
+///             this->object()._bus = &bus;
+///             return *this;
+///         }
+///     };
+///
+///     static auto create() -> builder;
+///
+///     private:
+///     friend class mtl::builder_object<adc>;
+///     void setup();
+///
+///     spi *_bus = nullptr;
+/// };
+///
+/// adc &ready = adc::create().with_bus(bus).setup();
+/// @endcode
+template<typename T>
+class builder_object
+{
+    public:
+    constexpr explicit builder_object(T &obj)
+        : _obj{&obj}
+    {
+    }
+
+    template<typename... Args>
+    constexpr auto setup(Args &&...args) -> T &
+    {
+        this->_obj->setup(std::forward<Args>(args)...);
+        return *this->_obj;
+    }
+
+    protected:
+    constexpr auto object() -> T &
+    {
+        return *this->_obj;
+    }
+
+    private:
+    T *_obj;
+};
+
 /// @brief Runs a callable object at the end of the scope.
 /// @note This class is menat to be used by `mtl::defer`
 template<typename Fn>
