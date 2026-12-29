@@ -4,10 +4,9 @@
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{structmtl_1_1largest__alignment_a0c2e6ce277d3d30737c139c48e2fe083}\label{structmtl_1_1largest__alignment_a0c2e6ce277d3d30737c139c48e2fe083} 
-using {\bfseries largest\+\_\+other} = typename \mbox{\hyperlink{structmtl_1_1largest__alignment}{largest\+\_\+alignment}}$<$ TRest... $>$\+::type
+using {\bfseries largest\+\_\+other} = typename \mbox{\hyperlink{structmtl_1_1largest__alignment}{largest\+\_\+alignment}}$<$TRest...$>$\+::type
 \item 
-\Hypertarget{structmtl_1_1largest__alignment_ac5a5733e2133bbe82c462ffa8cab4ef3}\label{structmtl_1_1largest__alignment_ac5a5733e2133bbe82c462ffa8cab4ef3} 
-using {\bfseries type} = std\+::conditional\+\_\+t$<$(std\+::alignment\+\_\+of\+\_\+v$<$ T1 $>$ $>$ std\+::alignment\+\_\+of\+\_\+v$<$ largest\+\_\+other $>$), T1, largest\+\_\+other $>$
+using \mbox{\hyperlink{structmtl_1_1largest__alignment_a4a8d1180c8fd3b7d4cf567d0a5f049e8}{type}}
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Static Public Attributes}
 \begin{DoxyCompactItemize}
@@ -15,6 +14,24 @@ using {\bfseries type} = std\+::conditional\+\_\+t$<$(std\+::alignment\+\_\+of\+
 \Hypertarget{structmtl_1_1largest__alignment_a344e543e91e59e6b2d0fdbfa71ccdaa6}\label{structmtl_1_1largest__alignment_a344e543e91e59e6b2d0fdbfa71ccdaa6} 
 static constexpr size\+\_\+t {\bfseries value} = std\+::alignment\+\_\+of\+\_\+v$<$type$>$
 \end{DoxyCompactItemize}
+
+
+\label{doc-typedef-members}
+\Hypertarget{structmtl_1_1largest__alignment_doc-typedef-members}
+\doxysubsection{Member Typedef Documentation}
+\Hypertarget{structmtl_1_1largest__alignment_a4a8d1180c8fd3b7d4cf567d0a5f049e8}\index{mtl::largest\_alignment$<$ T1, TRest $>$@{mtl::largest\_alignment$<$ T1, TRest $>$}!type@{type}}
+\index{type@{type}!mtl::largest\_alignment$<$ T1, TRest $>$@{mtl::largest\_alignment$<$ T1, TRest $>$}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily \label{structmtl_1_1largest__alignment_a4a8d1180c8fd3b7d4cf567d0a5f049e8} 
+template$<$typename T1, typename... TRest$>$ \\
+using \mbox{\hyperlink{structmtl_1_1largest__alignment}{mtl\+::largest\+\_\+alignment}}$<$ T1, TRest $>$\+::type}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ std::conditional\_t<}
+\DoxyCodeLine{\ \ \ \ (std::alignment\_of\_v<T1>\ >\ std::alignment\_of\_v<largest\_other>),\ T1,\ largest\_other>}
+
+\end{DoxyCode}
 
 
 The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}

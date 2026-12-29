@@ -14,25 +14,25 @@
 \DoxyCodeLine{00020\ }
 \DoxyCodeLine{00021\ \textcolor{keyword}{namespace\ }mtl}
 \DoxyCodeLine{00022\ \{}
-\DoxyCodeLine{00023\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ \textcolor{keywordtype}{size\_t}\ N>\ \textcolor{keyword}{class\ }static\_list;}
+\DoxyCodeLine{00023\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ \textcolor{keywordtype}{size\_t}\ N>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1static__list}{static\_list}};}
 \DoxyCodeLine{00024\ }
 \DoxyCodeLine{00025\ \textcolor{keyword}{namespace\ }static\_list\_detail}
 \DoxyCodeLine{00026\ \{}
 \DoxyCodeLine{00027\ \ \ \ \ \textcolor{comment}{//\ Basic\ element\ of\ a\ linked\ list.}}
 \DoxyCodeLine{00028\ \ \ \ \ \textcolor{comment}{//\ The\ contained\ data\ type\ is\ allocated\ directly\ in\ this\ structure.}}
 \DoxyCodeLine{00029\ \ \ \ \ \textcolor{comment}{//\ The\ intention\ is\ to\ allocate\ this\ type\ within\ a\ flat\ memory\ buffer.}}
-\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node}}}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>\ \textcolor{keyword}{struct\ }static\_list\_node}
 \DoxyCodeLine{00031\ \ \ \ \ \{}
-\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node}}\ *next\ =\ \textcolor{keyword}{nullptr};}
-\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node}}\ *prev\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ static\_list\_node\ *next\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ static\_list\_node\ *prev\ =\ \textcolor{keyword}{nullptr};}
 \DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ T\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ value\{\};}
 \DoxyCodeLine{00035\ }
-\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node}}()\ \textcolor{keyword}{noexcept}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ static\_list\_node()\ \textcolor{keyword}{noexcept}\ =\ \textcolor{keywordflow}{default};}
 \DoxyCodeLine{00037\ \ \ \ \ \};}
 \DoxyCodeLine{00038\ }
 \DoxyCodeLine{00039\ \ \ \ \ \textcolor{comment}{//\ Iterator\ for\ this\ linked\ list.}}
 \DoxyCodeLine{00040\ \ \ \ \ \textcolor{comment}{//\ Can\ be\ used\ to\ traverse\ forwards\ and\ reverse.}}
-\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ \textcolor{keywordtype}{size\_t}\ N,\ \textcolor{keywordtype}{bool}\ Reverse\ =\ false>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator}}}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ \textcolor{keywordtype}{size\_t}\ N,\ \textcolor{keywordtype}{bool}\ Reverse\ =\ false>\ \textcolor{keyword}{class\ }static\_list\_iterator}
 \DoxyCodeLine{00042\ \ \ \ \ \{}
 \DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *\_v\{\textcolor{keyword}{nullptr}\};}
 \DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{classmtl_1_1static__list}{static\_list<T,\ N>}};}
@@ -42,7 +42,7 @@
 \DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ T\ \&operator*()\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_v-\/>value;\ \}}
 \DoxyCodeLine{00049\ }
 \DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Move\ to\ the\ next\ element\ in\ the\ list.}}
-\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator}}\ \&operator++()\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{const}\ static\_list\_iterator\ \&operator++()\ \textcolor{keyword}{noexcept}}
 \DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \{}
 \DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (this-\/>\_v)}
 \DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
@@ -59,9 +59,9 @@
 \DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \}}
 \DoxyCodeLine{00066\ }
 \DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{friend}\ \textcolor{keyword}{auto}\ operator<=>(}
-\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator}}\ \&lhs,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator}}\ \&rhs)\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ static\_list\_iterator\ \&lhs,\ \textcolor{keyword}{const}\ static\_list\_iterator\ \&rhs)\ =\ \textcolor{keywordflow}{default};}
 \DoxyCodeLine{00069\ }
-\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \textcolor{keyword}{explicit}\ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator}}(\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *v)\ noexcept\ :\ \_v\{v\}\ \{\}}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \textcolor{keyword}{explicit}\ \textcolor{keyword}{constexpr}\ static\_list\_iterator(\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *v)\ noexcept\ :\ \_v\{v\}\ \{\}}
 \DoxyCodeLine{00071\ \ \ \ \ \};}
 \DoxyCodeLine{00072\ \}\ \textcolor{comment}{//\ namespace\ static\_list\_detail}}
 \DoxyCodeLine{00073\ }
@@ -75,18 +75,18 @@
 \DoxyCodeLine{00081\ \textcolor{comment}{//}}
 \DoxyCodeLine{00082\ \textcolor{comment}{//\ The\ list\ does\ not\ use\ C++\ exceptions.\ Instead,\ errors\ will\ result}}
 \DoxyCodeLine{00083\ \textcolor{comment}{//\ in\ operating\ system\ exceptions\ (SEGV)\ or\ hardware\ exceptions.}}
-\DoxyCodeLine{00084\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ \textcolor{keywordtype}{size\_t}\ N>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1static__list}{static\_list}}}
+\DoxyCodeLine{00084\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T,\ \textcolor{keywordtype}{size\_t}\ N>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1static__list_a32b17d72ea71189651222d4eafeb2144}{static\_list}}}
 \DoxyCodeLine{00085\ \{}
-\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ TT>\ \textcolor{keyword}{using\ }\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node}}\ =\ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_detail::static\_list\_node<TT>}};}
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ TT>\ \textcolor{keyword}{using\ }static\_list\_node\ =\ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_detail::static\_list\_node<TT>}};}
 \DoxyCodeLine{00087\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ TT,\ \textcolor{keywordtype}{size\_t}\ NN,\ \textcolor{keywordtype}{bool}\ Reverse>}
-\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator}}\ =\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_detail::static\_list\_iterator<TT,\ NN,\ Reverse>}};}
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keyword}{using\ }static\_list\_iterator\ =\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_detail::static\_list\_iterator<TT,\ NN,\ Reverse>}};}
 \DoxyCodeLine{00089\ }
-\DoxyCodeLine{00092\ \ \ \ \ std::array<uint8\_t,\ \textcolor{keyword}{sizeof}(\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}})\ *\ N>\ \_buffer;}
-\DoxyCodeLine{00094\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *\_free\ =\ this-\/>get\_array\_entry(0);}
-\DoxyCodeLine{00096\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *\_first\ =\ \textcolor{keyword}{nullptr};}
-\DoxyCodeLine{00098\ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *\_last\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00092\ \ \ \ \ std::array<uint8\_t,\ \textcolor{keyword}{sizeof}(static\_list\_node<T>)\ *\ N>\ \_buffer;}
+\DoxyCodeLine{00094\ \ \ \ \ static\_list\_node<T>\ *\_free\ =\ this-\/>get\_array\_entry(0);}
+\DoxyCodeLine{00096\ \ \ \ \ static\_list\_node<T>\ *\_first\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00098\ \ \ \ \ static\_list\_node<T>\ *\_last\ =\ \textcolor{keyword}{nullptr};}
 \DoxyCodeLine{00099\ }
-\DoxyCodeLine{00105\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *get\_free\_elem()}
+\DoxyCodeLine{00105\ \ \ \ \ \textcolor{keyword}{constexpr}\ static\_list\_node<T>\ *get\_free\_elem()}
 \DoxyCodeLine{00106\ \ \ \ \ \{}
 \DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (this-\/>\_free\ !=\ \textcolor{keyword}{nullptr})}
 \DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \{}
@@ -103,7 +103,7 @@
 \DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{nullptr};}
 \DoxyCodeLine{00120\ \ \ \ \ \}}
 \DoxyCodeLine{00121\ }
-\DoxyCodeLine{00124\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ return\_free\_elem(\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *elem)}
+\DoxyCodeLine{00124\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ return\_free\_elem(static\_list\_node<T>\ *elem)}
 \DoxyCodeLine{00125\ \ \ \ \ \{}
 \DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ elem-\/>prev\ =\ \textcolor{keyword}{nullptr};}
 \DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ elem-\/>next\ =\ this-\/>\_free;}
@@ -114,26 +114,26 @@
 \DoxyCodeLine{00132\ \ \ \ \ \ \ \ \ this-\/>\_free\ =\ elem;}
 \DoxyCodeLine{00133\ \ \ \ \ \}}
 \DoxyCodeLine{00134\ }
-\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *get\_array\_entry(\textcolor{keywordtype}{size\_t}\ i)}
+\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keyword}{constexpr}\ static\_list\_node<T>\ *get\_array\_entry(\textcolor{keywordtype}{size\_t}\ i)}
 \DoxyCodeLine{00137\ \ \ \ \ \{}
-\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ v\ =\ \textcolor{keyword}{reinterpret\_cast<}\mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *\textcolor{keyword}{>}(this-\/>\_buffer.data());}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ v\ =\ \textcolor{keyword}{reinterpret\_cast<}static\_list\_node<T>\ *\textcolor{keyword}{>}(this-\/>\_buffer.data());}
 \DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \&v[i];}
 \DoxyCodeLine{00140\ \ \ \ \ \}}
 \DoxyCodeLine{00141\ }
 \DoxyCodeLine{00142\ \ \ \ \ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00143\ \ \ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}\ \ \ \ \ \ \ \ =\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator<T,\ N,\ false>}};}
-\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_iterator}}\ \ =\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator<T,\ N,\ false>}};}
-\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{riterator}}\ \ \ \ \ \ \ =\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator<T,\ N,\ true>}};}
-\DoxyCodeLine{00146\ \ \ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_riterator}}\ =\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{static\_list\_iterator<T,\ N,\ true>}};}
+\DoxyCodeLine{00143\ \ \ \ \ \textcolor{keyword}{using\ }iterator\ \ \ \ \ \ \ \ =\ \textcolor{keyword}{const}\ static\_list\_iterator<T,\ N,\ false>;}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keyword}{using\ }const\_iterator\ \ =\ \textcolor{keyword}{const}\ static\_list\_iterator<T,\ N,\ false>;}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keyword}{using\ }riterator\ \ \ \ \ \ \ =\ \textcolor{keyword}{const}\ static\_list\_iterator<T,\ N,\ true>;}
+\DoxyCodeLine{00146\ \ \ \ \ \textcolor{keyword}{using\ }const\_riterator\ =\ \textcolor{keyword}{const}\ static\_list\_iterator<T,\ N,\ true>;}
 \DoxyCodeLine{00147\ }
-\DoxyCodeLine{00149\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_afcf224212419c710a812e584eff033ac}{begin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}(this-\/>\_first);\ \}}
-\DoxyCodeLine{00151\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_ac668f787f519a5bd4dd5bcb3b44655d9}{end}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}(\textcolor{keyword}{nullptr});\ \}}
-\DoxyCodeLine{00153\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_iterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_a52da6a9c64d3544545c0831a65cb73b5}{cbegin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}(this-\/>\_first);\ \}}
-\DoxyCodeLine{00155\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_iterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_afbf1c75040a69570e10b9ff4fb1c1b13}{cend}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}(\textcolor{keyword}{nullptr});\ \}}
-\DoxyCodeLine{00157\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{riterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_a39875f467bf070ffba2c6c54d6b39e74}{rbegin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{riterator}}(this-\/>\_last);\ \}}
-\DoxyCodeLine{00159\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{riterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_acfc8909139322cb7954d2fd2afa69e8d}{rend}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{riterator}}(\textcolor{keyword}{nullptr});\ \}}
-\DoxyCodeLine{00161\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_riterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_a8c8a101061d555607c141e412cfdf098}{crbegin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_riterator}}(this-\/>\_last);\ \}}
-\DoxyCodeLine{00163\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_riterator}}\ \mbox{\hyperlink{classmtl_1_1static__list_a6a6e624bfe39b01e769a98ba7f0f91b8}{crend}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{const\_riterator}}(\textcolor{keyword}{nullptr});\ \}}
+\DoxyCodeLine{00149\ \ \ \ \ \textcolor{keyword}{constexpr}\ iterator\ \mbox{\hyperlink{classmtl_1_1static__list_afcf224212419c710a812e584eff033ac}{begin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ iterator(this-\/>\_first);\ \}}
+\DoxyCodeLine{00151\ \ \ \ \ \textcolor{keyword}{constexpr}\ iterator\ \mbox{\hyperlink{classmtl_1_1static__list_ac668f787f519a5bd4dd5bcb3b44655d9}{end}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ iterator(\textcolor{keyword}{nullptr});\ \}}
+\DoxyCodeLine{00153\ \ \ \ \ \textcolor{keyword}{constexpr}\ const\_iterator\ \mbox{\hyperlink{classmtl_1_1static__list_a52da6a9c64d3544545c0831a65cb73b5}{cbegin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ iterator(this-\/>\_first);\ \}}
+\DoxyCodeLine{00155\ \ \ \ \ \textcolor{keyword}{constexpr}\ const\_iterator\ \mbox{\hyperlink{classmtl_1_1static__list_afbf1c75040a69570e10b9ff4fb1c1b13}{cend}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ iterator(\textcolor{keyword}{nullptr});\ \}}
+\DoxyCodeLine{00157\ \ \ \ \ \textcolor{keyword}{constexpr}\ riterator\ \mbox{\hyperlink{classmtl_1_1static__list_a39875f467bf070ffba2c6c54d6b39e74}{rbegin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ riterator(this-\/>\_last);\ \}}
+\DoxyCodeLine{00159\ \ \ \ \ \textcolor{keyword}{constexpr}\ riterator\ \mbox{\hyperlink{classmtl_1_1static__list_acfc8909139322cb7954d2fd2afa69e8d}{rend}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ riterator(\textcolor{keyword}{nullptr});\ \}}
+\DoxyCodeLine{00161\ \ \ \ \ \textcolor{keyword}{constexpr}\ const\_riterator\ \mbox{\hyperlink{classmtl_1_1static__list_a8c8a101061d555607c141e412cfdf098}{crbegin}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ const\_riterator(this-\/>\_last);\ \}}
+\DoxyCodeLine{00163\ \ \ \ \ \textcolor{keyword}{constexpr}\ const\_riterator\ \mbox{\hyperlink{classmtl_1_1static__list_a6a6e624bfe39b01e769a98ba7f0f91b8}{crend}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ const\_riterator(\textcolor{keyword}{nullptr});\ \}}
 \DoxyCodeLine{00164\ }
 \DoxyCodeLine{00167\ \ \ \ \ \textcolor{keyword}{constexpr}\ T\ \&\mbox{\hyperlink{classmtl_1_1static__list_a9a2943da8c3a7deffe230b8640c0cd0e}{front}}()\ noexcept\ \{\ \textcolor{keywordflow}{return}\ this-\/>\_first-\/>value;\ \}}
 \DoxyCodeLine{00168\ }
@@ -181,7 +181,7 @@
 \DoxyCodeLine{00214\ }
 \DoxyCodeLine{00216\ \ \ \ \ [[nodiscard]]\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classmtl_1_1static__list_a9a8191f663d14a231d2da1e3f0878efb}{empty}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ this-\/>\_first\ ==\ \textcolor{keyword}{nullptr};\ \}}
 \DoxyCodeLine{00217\ }
-\DoxyCodeLine{00223\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}...\ Args>\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmtl_1_1static__list_a0c6006582948e2dfd60f1c7ae5b2275f}{emplace}}(\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}\ i,\ Args\ \&\&...args)}
+\DoxyCodeLine{00223\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}...\ Args>\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmtl_1_1static__list_a0c6006582948e2dfd60f1c7ae5b2275f}{emplace}}(iterator\ i,\ Args\ \&\&...args)}
 \DoxyCodeLine{00224\ \ \ \ \ \{}
 \DoxyCodeLine{00225\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{auto}\ elem\ =\ this-\/>get\_free\_elem())}
 \DoxyCodeLine{00226\ \ \ \ \ \ \ \ \ \{}
@@ -259,7 +259,7 @@
 \DoxyCodeLine{00302\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ push\_back(\textcolor{keyword}{const}\ T\ \&value)\ \{\ this-\/>\mbox{\hyperlink{classmtl_1_1static__list_ad5382feda350a853342eed6900071b6a}{emplace\_back}}(value);\ \}}
 \DoxyCodeLine{00303\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ push\_back(T\ \&\&value)\ \{\ this-\/>\mbox{\hyperlink{classmtl_1_1static__list_ad5382feda350a853342eed6900071b6a}{emplace\_back}}(move(value));\ \}}
 \DoxyCodeLine{00304\ }
-\DoxyCodeLine{00306\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmtl_1_1static__list_abcac9f7cb239fffa18d0fe7c435d96ac}{erase}}(\mbox{\hyperlink{classmtl_1_1static__list__detail_1_1static__list__iterator}{iterator}}\ i)}
+\DoxyCodeLine{00306\ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmtl_1_1static__list_abcac9f7cb239fffa18d0fe7c435d96ac}{erase}}(iterator\ i)}
 \DoxyCodeLine{00307\ \ \ \ \ \{}
 \DoxyCodeLine{00308\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ org\_ptr\ =\ i.v\_;}
 \DoxyCodeLine{00309\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Remove\ from\ list}}
@@ -291,8 +291,8 @@
 \DoxyCodeLine{00335\ }
 \DoxyCodeLine{00337\ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1static__list_a32b17d72ea71189651222d4eafeb2144}{static\_list}}()\ noexcept}
 \DoxyCodeLine{00338\ \ \ \ \ \{}
-\DoxyCodeLine{00339\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *prev\ \ \ \ \ \ =\ \textcolor{keyword}{nullptr};}
-\DoxyCodeLine{00340\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structmtl_1_1static__list__detail_1_1static__list__node}{static\_list\_node<T>}}\ *this\_node\ =\ this-\/>get\_array\_entry(0);}
+\DoxyCodeLine{00339\ \ \ \ \ \ \ \ \ static\_list\_node<T>\ *prev\ \ \ \ \ \ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00340\ \ \ \ \ \ \ \ \ static\_list\_node<T>\ *this\_node\ =\ this-\/>get\_array\_entry(0);}
 \DoxyCodeLine{00341\ }
 \DoxyCodeLine{00342\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Iterate\ over\ each\ element\ and\ ensure\ next\ and\ prev\ are\ set.}}
 \DoxyCodeLine{00343\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{size\_t}\ i\ =\ 0u;\ i\ <\ N;\ ++i)}

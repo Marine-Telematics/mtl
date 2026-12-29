@@ -19,13 +19,13 @@
 \DoxyCodeLine{00023\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1function}{function}};}
 \DoxyCodeLine{00024\ }
 \DoxyCodeLine{00025\ \textcolor{keyword}{template}<\textcolor{keywordtype}{size\_t}\ Size,\ \textcolor{keyword}{typename}\ R,\ \textcolor{keyword}{typename}...\ Args>}
-\DoxyCodeLine{00026\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1function}{function}}<Size,\ R(Args...)>}
+\DoxyCodeLine{00026\ \textcolor{keyword}{class\ }function<Size,\ R(Args...)>}
 \DoxyCodeLine{00027\ \{}
 \DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{function}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00029\ \ \ \ \ function()\ =\ \textcolor{keywordflow}{default};}
 \DoxyCodeLine{00030\ }
 \DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ F>}
-\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{function}}(F\ f)}
+\DoxyCodeLine{00032\ \ \ \ \ function(F\ f)}
 \DoxyCodeLine{00033\ \ \ \ \ \{}
 \DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static\_assert}(\textcolor{keyword}{sizeof}(F)\ <=\ Size,\ \textcolor{stringliteral}{"{}Callable\ too\ large"{}});}
 \DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static\_assert}(std::is\_invocable\_r\_v<R,\ F\&,\ Args...>,}
@@ -51,15 +51,15 @@
 \DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \}}
 \DoxyCodeLine{00056\ \ \ \ \ \}}
 \DoxyCodeLine{00057\ }
-\DoxyCodeLine{00058\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{function}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1function}{function}}\&)\ =\ \textcolor{keyword}{delete};}
-\DoxyCodeLine{00059\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{function}}\&\ operator=(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmtl_1_1function}{function}}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00058\ \ \ \ \ function(\textcolor{keyword}{const}\ function\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00059\ \ \ \ \ function\&\ operator=(\textcolor{keyword}{const}\ function\&)\ =\ \textcolor{keyword}{delete};}
 \DoxyCodeLine{00060\ }
-\DoxyCodeLine{00061\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{function}}(\mbox{\hyperlink{classmtl_1_1function}{function}}\ \&\&other)\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00061\ \ \ \ \ function(function\ \&\&other)\ \textcolor{keyword}{noexcept}}
 \DoxyCodeLine{00062\ \ \ \ \ \{}
 \DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ this-\/>move\_from(std::move(other));}
 \DoxyCodeLine{00064\ \ \ \ \ \}}
 \DoxyCodeLine{00065\ }
-\DoxyCodeLine{00066\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{function}}\&\ operator=(\mbox{\hyperlink{classmtl_1_1function}{function}}\ \&\&other)\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00066\ \ \ \ \ function\&\ operator=(function\ \&\&other)\ \textcolor{keyword}{noexcept}}
 \DoxyCodeLine{00067\ \ \ \ \ \{}
 \DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ !=\ \&other)}
 \DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \{}
@@ -70,7 +70,7 @@
 \DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
 \DoxyCodeLine{00075\ \ \ \ \ \}}
 \DoxyCodeLine{00076\ }
-\DoxyCodeLine{00077\ \ \ \ \ \mbox{\hyperlink{classmtl_1_1function}{\string~function}}()\ \{\ this-\/>reset();\ \}}
+\DoxyCodeLine{00077\ \ \ \ \ \string~function()\ \{\ this-\/>reset();\ \}}
 \DoxyCodeLine{00078\ }
 \DoxyCodeLine{00079\ \ \ \ \ \textcolor{keyword}{explicit}\ \textcolor{keyword}{operator}\ bool()\textcolor{keyword}{\ const}}
 \DoxyCodeLine{00080\ \textcolor{keyword}{\ \ \ \ }\{}
@@ -99,7 +99,7 @@
 \DoxyCodeLine{00103\ \ \ \ \ R\ (*\_invoke)(\textcolor{keywordtype}{void}*,\ Args...)\ =\ \textcolor{keyword}{nullptr};}
 \DoxyCodeLine{00104\ \ \ \ \ void\ (*\_destroy)(\textcolor{keywordtype}{void}*)\ =\ \textcolor{keyword}{nullptr};}
 \DoxyCodeLine{00105\ }
-\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{void}\ move\_from(\mbox{\hyperlink{classmtl_1_1function}{function}}\&\&\ other)}
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{void}\ move\_from(function\&\&\ other)}
 \DoxyCodeLine{00107\ \ \ \ \ \{}
 \DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (other.\_invoke)}
 \DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \{}

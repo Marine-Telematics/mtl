@@ -4,10 +4,9 @@
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{structmtl_1_1largest__type_a2ad6625ae3f85ffc59abb8fba4f50a45}\label{structmtl_1_1largest__type_a2ad6625ae3f85ffc59abb8fba4f50a45} 
-using {\bfseries largest\+\_\+other} = typename \mbox{\hyperlink{structmtl_1_1largest__type}{largest\+\_\+type}}$<$ TRest... $>$\+::type
+using {\bfseries largest\+\_\+other} = typename \mbox{\hyperlink{structmtl_1_1largest__type}{largest\+\_\+type}}$<$TRest...$>$\+::type
 \item 
-\Hypertarget{structmtl_1_1largest__type_afa12ec4ae4d86c23643ac96fb715dcf7}\label{structmtl_1_1largest__type_afa12ec4ae4d86c23643ac96fb715dcf7} 
-using {\bfseries type} = std\+::conditional\+\_\+t$<$(sizeof(T1) $>$ sizeof(largest\+\_\+other)), T1, largest\+\_\+other $>$
+using \mbox{\hyperlink{structmtl_1_1largest__type_add1cbe407c89fc52800b362bd4a1fdf4}{type}}
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Static Public Attributes}
 \begin{DoxyCompactItemize}
@@ -15,6 +14,24 @@ using {\bfseries type} = std\+::conditional\+\_\+t$<$(sizeof(T1) $>$ sizeof(larg
 \Hypertarget{structmtl_1_1largest__type_a026c38248435bc97ea8213b2894dd400}\label{structmtl_1_1largest__type_a026c38248435bc97ea8213b2894dd400} 
 static constexpr size\+\_\+t {\bfseries size} = sizeof(type)
 \end{DoxyCompactItemize}
+
+
+\label{doc-typedef-members}
+\Hypertarget{structmtl_1_1largest__type_doc-typedef-members}
+\doxysubsection{Member Typedef Documentation}
+\Hypertarget{structmtl_1_1largest__type_add1cbe407c89fc52800b362bd4a1fdf4}\index{mtl::largest\_type$<$ T1, TRest $>$@{mtl::largest\_type$<$ T1, TRest $>$}!type@{type}}
+\index{type@{type}!mtl::largest\_type$<$ T1, TRest $>$@{mtl::largest\_type$<$ T1, TRest $>$}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily \label{structmtl_1_1largest__type_add1cbe407c89fc52800b362bd4a1fdf4} 
+template$<$typename T1, typename... TRest$>$ \\
+using \mbox{\hyperlink{structmtl_1_1largest__type}{mtl\+::largest\+\_\+type}}$<$ T1, TRest $>$\+::type}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ std::conditional\_t<}
+\DoxyCodeLine{\ \ \ \ (\textcolor{keyword}{sizeof}(T1)\ >\ \textcolor{keyword}{sizeof}(largest\_other)),\ T1,\ largest\_other>}
+
+\end{DoxyCode}
 
 
 The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}

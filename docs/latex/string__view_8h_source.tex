@@ -14,7 +14,7 @@
 \DoxyCodeLine{00018\ \textcolor{keyword}{namespace\ }detail\_string\_view}
 \DoxyCodeLine{00019\ \{}
 \DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ CharT>}
-\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{basic\_string\_view}}}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{class\ }basic\_string\_view}
 \DoxyCodeLine{00022\ \ \ \ \ \{}
 \DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
 \DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keyword}{using\ }char\_type\ \ \ \ \ =\ CharT;}
@@ -23,7 +23,7 @@
 \DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \textcolor{keyword}{using\ }size\_type\ \ \ \ \ =\ size\_t;}
 \DoxyCodeLine{00028\ }
 \DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keywordtype}{size\_t}ype\ N>}
-\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{basic\_string\_view}}(CharT\ (\&a)[N])}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ basic\_string\_view(CharT\ (\&a)[N])}
 \DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ :\ \_p(a),\ \_sz(N\ -\/\ 1)\ \{\}}
 \DoxyCodeLine{00032\ }
 \DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{constexpr}\ \textcolor{keyword}{auto}\ operator[](\textcolor{keyword}{const}\ size\_type\ n)\ \textcolor{keyword}{const}\ -\/>\ char\_type}
@@ -45,8 +45,8 @@
 \DoxyCodeLine{00049\ \ \ \ \ \};}
 \DoxyCodeLine{00050\ \}}
 \DoxyCodeLine{00051\ }
-\DoxyCodeLine{00052\ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{string\_view}}\ \ \ \ \ \ \ \ \ =\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{detail\_string\_view::basic\_string\_view<const\ char>}};}
-\DoxyCodeLine{00053\ \textcolor{keyword}{using\ }\mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{mutable\_string\_view}}\ =\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{detail\_string\_view::basic\_string\_view<char>}};}
+\DoxyCodeLine{00052\ \textcolor{keyword}{using\ }string\_view\ \ \ \ \ \ \ \ \ =\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{detail\_string\_view::basic\_string\_view<const\ char>}};}
+\DoxyCodeLine{00053\ \textcolor{keyword}{using\ }mutable\_string\_view\ =\ \mbox{\hyperlink{classmtl_1_1detail__string__view_1_1basic__string__view}{detail\_string\_view::basic\_string\_view<char>}};}
 \DoxyCodeLine{00054\ \}}
 \DoxyCodeLine{00055\ }
 \DoxyCodeLine{00056\ \textcolor{preprocessor}{\#endif}}

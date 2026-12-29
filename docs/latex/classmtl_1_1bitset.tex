@@ -8,8 +8,7 @@ struct \mbox{\hyperlink{structmtl_1_1bitset_1_1bit__ref}{bit\+\_\+ref}}
 \doxysubsubsection*{Public Types}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classmtl_1_1bitset_ae1936623313b3904e4e995559ff64b26}\label{classmtl_1_1bitset_ae1936623313b3904e4e995559ff64b26} 
-using {\bfseries value\+\_\+type} = std\+::conditional\+\_\+t$<$ N$<$=8u, uint8\+\_\+t, std\+::conditional\+\_\+t$<$ N$<$=16u, uint16\+\_\+t, std\+::conditional\+\_\+t$<$ N$<$=32u, uint32\+\_\+t, uint64\+\_\+t $>$ $>$ $>$
+using \mbox{\hyperlink{classmtl_1_1bitset_a151c9cea091a98c85865d136501c9def}{value\+\_\+type}}
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
@@ -26,6 +25,27 @@ constexpr auto {\bfseries operator\mbox{[}$\,$\mbox{]}} (const size\+\_\+t i) -\
 \Hypertarget{classmtl_1_1bitset_a7c95b0cdf5690ef847f0cabe4d98d651}\label{classmtl_1_1bitset_a7c95b0cdf5690ef847f0cabe4d98d651} 
 constexpr auto {\bfseries operator\mbox{[}$\,$\mbox{]}} (size\+\_\+t i) const -\/$>$ bool
 \begin{DoxyCompactList}\small\item\em Gets the value of a single bit. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{doc-typedef-members}
+\Hypertarget{classmtl_1_1bitset_doc-typedef-members}
+\doxysubsection{Member Typedef Documentation}
+\Hypertarget{classmtl_1_1bitset_a151c9cea091a98c85865d136501c9def}\index{mtl::bitset$<$ N $>$@{mtl::bitset$<$ N $>$}!value\_type@{value\_type}}
+\index{value\_type@{value\_type}!mtl::bitset$<$ N $>$@{mtl::bitset$<$ N $>$}}
+\doxysubsubsection{\texorpdfstring{value\_type}{value\_type}}
+{\footnotesize\ttfamily \label{classmtl_1_1bitset_a151c9cea091a98c85865d136501c9def} 
+template$<$size\+\_\+t N = 0u$>$ \\
+using \mbox{\hyperlink{classmtl_1_1bitset}{mtl\+::bitset}}$<$ N $>$\+::value\+\_\+type}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ std::conditional\_t<N\ <=\ 8u,\ \ uint8\_t,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ std::conditional\_t<N\ <=\ 16u,\ uint16\_t,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ std::conditional\_t<N\ <=\ 32u,\ uint32\_t,}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ uint64\_t>>>}
+
+\end{DoxyCode}
 
 
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}

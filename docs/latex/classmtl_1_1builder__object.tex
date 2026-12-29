@@ -1,0 +1,70 @@
+\doxysection{mtl\+::builder\+\_\+object\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{classmtl_1_1builder__object}{}\label{classmtl_1_1builder__object}\index{mtl::builder\_object$<$ T $>$@{mtl::builder\_object$<$ T $>$}}
+
+
+Base of the builder a class hands out while it is being configured\+: the object stays out of reach until {\ttfamily setup()}, which runs {\ttfamily T\+::setup(args...)} and returns it.  
+
+
+
+
+{\ttfamily \#include $<$utility.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmtl_1_1builder__object_a516243440ce71ac4ea05ad2ec61875ff}\label{classmtl_1_1builder__object_a516243440ce71ac4ea05ad2ec61875ff} 
+constexpr {\bfseries builder\+\_\+object} (T \&obj)
+\item 
+\Hypertarget{classmtl_1_1builder__object_a29b13505f6546f015b46fb0636450008}\label{classmtl_1_1builder__object_a29b13505f6546f015b46fb0636450008} 
+{\footnotesize template$<$typename... Args$>$ }\\constexpr auto {\bfseries setup} (Args \&\&...args) -\/$>$ T \&
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmtl_1_1builder__object_aec64b5dc4062428f7ce2c34d69e6a1ad}\label{classmtl_1_1builder__object_aec64b5dc4062428f7ce2c34d69e6a1ad} 
+constexpr auto {\bfseries object} () -\/$>$ T \&
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class mtl\+::builder\+\_\+object$<$ T $>$}
+Base of the builder a class hands out while it is being configured\+: the object stays out of reach until {\ttfamily setup()}, which runs {\ttfamily T\+::setup(args...)} and returns it. 
+
+\begin{DoxyNote}{Note}
+The derived builder carries the configuration methods and reaches the object through {\ttfamily object()}. {\ttfamily T} keeps its {\ttfamily setup()} private and declares {\ttfamily friend class \doxylink{classmtl_1_1builder__object}{mtl\+::builder\+\_\+object}\texorpdfstring{$<$}{<}T\texorpdfstring{$>$}{>}}.
+\end{DoxyNote}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{class\ }adc}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{class\ }builder\ :\ \textcolor{keyword}{public}\ mtl::builder\_object<adc>}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keyword}{using\ }builder\_object::builder\_object;}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ with\_bus(spi\ \&bus)\ -\/>\ builder\ \&}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ this-\/>object().\_bus\ =\ \&bus;}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\ \ \ \ \};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{auto}\ create()\ -\/>\ builder;}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }mtl::builder\_object<adc>;}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordtype}{void}\ setup();}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ spi\ *\_bus\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{adc\ \&ready\ =\ adc::create().with\_bus(bus).setup();}
+
+\end{DoxyCode}
+ 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+include/mtl/\mbox{\hyperlink{utility_8h}{utility.\+h}}\end{DoxyCompactItemize}

@@ -1,4 +1,4 @@
 var singleton_8h =
 [
-    [ "mtl::singleton< T >", "classmtl_1_1singleton.html", "classmtl_1_1singleton" ]
+    [ "mtl::singleton&lt; T &gt;", "classmtl_1_1singleton.html", null ]
 ];

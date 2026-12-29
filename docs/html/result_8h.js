@@ -1,5 +1,5 @@
 var result_8h =
 [
-    [ "mtl::err< E >", "structmtl_1_1err.html", "structmtl_1_1err" ],
-    [ "mtl::result< T, E >", "classmtl_1_1result.html", "classmtl_1_1result" ]
+    [ "mtl::err&lt; E &gt;", "structmtl_1_1err.html", null ],
+    [ "mtl::result&lt; T, E &gt;", "classmtl_1_1result.html", null ]
 ];
